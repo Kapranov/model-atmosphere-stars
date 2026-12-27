@@ -1,6 +1,56 @@
 ## Model atmospheres for G, F, A, B, and O stars. by Kurucz, R.L.
 
-A grid of  LTE  model atmospheres is presented for effective temperatures
+LTE stands for Local Thermodynamic Equilibrium, a foundational assumption
+in  stellar  astrophysics  where  the  physical  state of the  gas at any
+specific depth  in a star's  atmosphere is governed solely  by its  local
+temperature  and  density,  matching  the thermodynamic  laws of an ideal
+closed box at that exact temperature.
+
+**Why LTE Is Needed in Stellar Atmospheres**
+
+A  star's  atmosphere  is not in global thermodynamic equilibrium because
+energy  constantly  flows  outward  and  escapes  into space as radiation
+(meaning the  radiation  field is anisotropic and does  not follow a pure
+blackbody curve). However, if particle collisions occur frequently enough
+relative to radiative transitions,  the gas locally behaves as if it were
+in equilibrium.
+
+**Core Governing Laws Under LTE**
+
+Assuming LTE  dramatically  simplifies  radiative  transfer  calculations
+because atomic populations and emission properties depend only  on  local
+state variables (T and electron density $n_e$) rather  than the non-local
+radiation field:
+
+* Velocity Distribution. Particles follow a local Maxwell-Boltzmann
+  distribution at the local kinetic temperature $T$.
+* Excitation States. The ratio of atoms in different energy levels is set
+  by the Boltzmann equation.
+* Ionization Balance.  The  fraction of atoms in each ionization stage is
+  set by the Saha equation.
+* Source Function. The ratio of emission to absorption coefficients
+  $S_v=J_v/\alpha_v$ equals the Planck blackbody function $B_v(T)$ at the
+  local temperature.
+
+**When LTE Holds vs. Breaks Down**
+
+* Where LTE Holds Well. Deeper photospheric layers and main-sequence A, F,
+  and G stars,  where high gas density ensures collisional excitation and
+  ionization dominate over radiative processes.
+* Where LTE Breaks Down (Non-LTE / NLTE).
+  - Hot O and B stars ($T_{\text{eff}}\ne 30,000 K$). Intense ultraviolet
+    radiation drives photoionization and radiative excitation faster than
+    collisions can restore equilibrium.
+  - Low-density  atmospheres (Supergiants and upper chromospheres). Fewer
+    collisions per second allow  the  radiation  field to decouple atomic
+    level populations from the local kinetic temperature.
+  - Cores of strong spectral lines. Lines like $H_{\alpha}$ or
+    $C_{\alpha} H$ & $K$ form high in the atmosphere where photons escape
+    easily, causing the line core to drop below the local Planck function.
+
+**Main concept**
+
+A grid of  LTE model atmospheres is presented for effective temperatures
 ranging from 5500  to  50,000 K, gravities from the main sequence down to
 the radiation-pressure limit, and abundances solar, 1/10 solar, and 1/100
 solar.  The  models  were  computed by use of a statistical distribution-
