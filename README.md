@@ -1,4 +1,4 @@
-# Model atmospheres for G, F, A, B, and O stars. by Kurucz, R.L.
+## Model atmospheres for G, F, A, B, and O stars. by Kurucz, R.L.
 
 A grid of  LTE  model atmospheres is presented for effective temperatures
 ranging from 5500  to  50,000 K, gravities from the main sequence down to
