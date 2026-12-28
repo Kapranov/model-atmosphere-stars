@@ -301,8 +301,7 @@ end program
     column widths of format `101` (`9 + 10 + 6 = 25` characters wide).
 
 
-**Inspect the 7 atmospheric depth columns (`RHOX`, `T`, `P`, `XNE`, `ABROSS`,
-`ACCRAD`, `VTURB`) and their physical units from `note.tex`**
+## Inspect the 7 atmospheric depth columns (`RHOX`, `T`, `P`, `XNE`, `ABROSS`, `ACCRAD`, `VTURB`) and their physical units from `note.tex`**
 
 The 7 atmospheric depth columns in Table 4 (`READ DECK6`) describe the physical
 stratification of the stellar photosphere in CGS units from the top of the
