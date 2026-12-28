@@ -125,7 +125,7 @@ the linear scale factor $10^{\text{abund}} = 10^{0.00} = 1.0$.
 
 Rows 34–43 loop through all 342 wavelengths, convert Kurucz's Eddington
 flux $H_{\nu }$ into logarithmic flux per unit wavelength
-$left(\log_{10} F_\lambda\right)$ and calculate the spectral line-blocking
+$\left(\log_{10} F_\lambda\right)$ and calculate the spectral line-blocking
 fraction (**BF**).
 
 Here is the line-by-line breakdown of that loop:
