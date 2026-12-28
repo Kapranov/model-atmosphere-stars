@@ -97,7 +97,7 @@ equilibrium (LTE) stellar atmosphere models computed with the ATLAS code
 
 
 `abund` is the logarithmic metal abundance relative to the Sun
-$\left(\log[\text{M/H}]\right) \ \text{or} \ \left([\text{Fe/H}]\right)$,
+$\left(\log[\text{M/H}]\right) \ \text{or} \ \left([\text{Fe/H}]\right)$
 measured in dex.
 
 **What the Values Mean in the Kurucz Grid**
@@ -105,27 +105,27 @@ measured in dex.
 * **`0.00` (Solar metallicity)**: The star has the same heavy-element
   fraction (all elements heavier than helium) as the Sun
   (`ABUNDANCE SCALE 1.`).
-* **Positive values (`+0.50`, `+1.00`)**: Metal-rich stars—for example,
+* **Positive values (`+0.50`, `+1.00`)**: Metal-rich stars for example,
   `+1.00` means $10^{+1.0} = 10\times$ the solar metal abundance.
 * **Negative values (`-0.50`, `-1.00`, `-2.00`, `-3.00`)**: Metal-poor
-  stars—for example, -1.00 means $10^{-1.0} = 0.1\times$ (one-tenth)
+  stars for example, -1.00 means $10^{-1.0} = 0.1\times$ (one-tenth)
   the solar metal abundance.
 * **`-9.99`**: Kurucz's special flag value representing a virtually
   metal-free atmosphere $10^{-9.99} \approx 0$ metals, consisting
   purely of hydrogen and helium).
 
-In the parameter line (`  5500.  0.00  0.00`), `abund` is the third
+In the parameter line (`5500. 0.00 0.00`), `abund` is the third
 number (`0.00`).
 
 In the Table 4 atmosphere header (`ABUNDANCE SCALE 1`), Kurucz writes
 the linear scale factor $10^{\text{abund}} = 10^{0.00} = 1.0$.
 
 
-**Examine rows 34–43 of readfile.f90 next (the logFlux and BF equations)**
+**Examine rows 34–43 of `readfile.f90` next (logFlux and BF equations)**
 
 Rows 34–43 loop through all 342 wavelengths, convert Kurucz's Eddington
 flux $H_{\nu }$ into logarithmic flux per unit wavelength
-($\log_{10} F_\lambda$), and calculate the spectral line-blocking
+$left(\log_{10} F_\lambda\right)$ and calculate the spectral line-blocking
 fraction (**BF**).
 
 Here is the line-by-line breakdown of that loop:
