@@ -331,9 +331,9 @@ Table 4 Atmospheric Depth Columns (READ DECK6)
 
 Additional Header & Footer Lines in Table 4
 
-• TEFF ... GRAVITY ... LTE / ABUNDANCE SCALE ...: Specifies effective temperature (K), $\log_{10} g \ cm s^2$, Local Thermodynamic Equilibrium (LTE), and linear metallicity scale $10^{[\text{M/H}]}$.
-• READ DECK6 40 ...: Indicates the ATLAS6 atmosphere deck format and number of depth layers (40 for models 1–609; 64 for improved convective models 610–1200).
-• PRADK ...: Radiation pressure at the top boundary layer $dyn \ cm^{-2}$.
+* TEFF ... GRAVITY ... LTE / ABUNDANCE SCALE ...: Specifies effective temperature (K), $\log_{10} g \ cm \ s^2$, Local Thermodynamic Equilibrium (LTE), and linear metallicity scale $10^{[\text{M/H}]}$.
+* READ DECK6 40 ...: Indicates the ATLAS6 atmosphere deck format and number of depth layers (40 for models 1–609; 64 for improved convective models 610–1200).
+* PRADK ...: Radiation pressure at the top boundary layer $dyn \ cm^{-2}$.
 
 ## It has compiled an old version
 
