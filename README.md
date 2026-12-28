@@ -97,8 +97,8 @@ equilibrium (LTE) stellar atmosphere models computed with the ATLAS code
 
 
 `abund` is the logarithmic metal abundance relative to the Sun
-$\left(\log\left[\text{M/H}\right]\right)$ or $\left([\text{Fe/H}]\right)$, measured
-in dex.
+$\left(\log[\text{M/H}]\right) \ \text{or} \ \left([\text{Fe/H}]\right)$,
+measured in dex.
 
 **What the Values Mean in the Kurucz Grid**
 
