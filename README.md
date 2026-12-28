@@ -318,8 +318,6 @@ Kurucz ATLAS6 / `note.tex` CGS units:
 
 Table 4 Atmospheric Depth Columns (READ DECK6)
 
-The 7 atmospheric depth columns describe the physical stratification of the stellar photosphere in CGS units from the top of the atmosphere down into the deeper convective or radiative layers:
-
 Column	Header	Physical Quantity	CGS Units	Physical Meaning in the Atmosphere
 1
 	RHOX	Column mass density (\(\int \rho \, dz\))	g cm⁻²	Mass of gas in a 1 cm² vertical column above that depth layer; serves as the independent vertical depth coordinate.
