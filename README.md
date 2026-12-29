@@ -351,9 +351,17 @@ intends to do for zero fluxes:
 if (HNU(i) .eq. 0.0) goto 100
 ```
 
+on this:
+
+```
+if (HNU(i) .le. 0.0) goto 100
+```
+
 ## It has compiled an old version (1979) `VI/39/readfile.f`
 
 ```bash
+sed -i 's/if (HNU(i) \.eq\. 0\.0) goto 100/if (HNU(i) .le. 0.0) goto 100/' ./VI/39/readfile.f
+
 gfortran -std=legacy ./VI/39/readfile.f -o ./readfile
 
 ./readfile < ./VI/39/main > output_readfile.txt

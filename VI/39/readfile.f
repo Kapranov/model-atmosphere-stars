@@ -22,7 +22,7 @@ C
   103 format(' Model',I5, ': Teff=',F7.0, ' grav=',F6.2, ' Abun=',F6.2)
   104 format('   lambda   logFlux    BF')
       do 100 i = 1, 342
-      if (HNU(i) .le. 0.0) goto 100
+      if (HNU(i) .eg. 0.0) goto 100
       f1 = alog10(1.19917E18*HNU(i)/WAVE(i)**2)
       f2 = 1.-HNU(i)/CONT(i)
       print 101, WAVE(i), f1, f2
