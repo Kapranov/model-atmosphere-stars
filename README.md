@@ -323,7 +323,7 @@ Table 4 Atmospheric Depth Columns (READ DECK6)
 | 1 | RHOX | Column mass density ($\int \rho \ dz$) | $g cm^2$ | Mass of gas in a 1 cm² vertical column above that depth layer; serves as the independent vertical depth coordinate. |
 | 2 | T | Kinetic temperature | K | Local gas temperature at that atmospheric layer (starts cool near the outer boundary and rises steeply inward). |
 | 3 | P	| Total gas pressure | dyn $cm^{-2}$ | Thermal gas pressure $P_{\text{gas}}$ supporting the overlying column weight ($P \approx g$ RHOX in hydrostatic equilibrium). |
-| 4 | XNE | Electron number density $n_{e}$ | $cm^2$ |	Number of free electrons per cubic centimeter, controlling continuous opacity ($H^{⁻}$ and electron scattering) and Stark broadening. |
+| 4 | XNE | Electron number density $n_{e}$ | $cm^3$ |	Number of free electrons per cubic centimeter, controlling continuous opacity ($H^{⁻}$ and electron scattering) and Stark broadening. |
 | 5 | ABROSS | Rosseland mean opacity $\kappa_{\text{Ross}}$ |$cm^2 g^{-1}$ | Frequency-averaged mass absorption coefficient governing radiative energy transport through the layer. |
 | 6 | ACCRAD | Radiative acceleration $g_{\text{rad}}$ | $cm s^{-2}$ |	Outward acceleration exerted on the gas by radiation pressure; compared directly against surface gravity $g = 10^{\log g}$. |
 | 7 | VTURB	| Microturbulent velocity $\xi_{t}$ | $cm s^{-1}$	| Small-scale non-thermal gas velocity broadening spectral lines (0. in the 1979 ATLAS6 models). |
@@ -331,7 +331,7 @@ Table 4 Atmospheric Depth Columns (READ DECK6)
 
 Additional Header & Footer Lines in Table 4
 
-* `TEFF ... GRAVITY ... LTE / ABUNDANCE SCALE ...`: Specifies effective temperature (K), $\log_{10} g \ cm \ s^2$, Local Thermodynamic Equilibrium (LTE), and linear metallicity scale $10^{[\text{M/H}]}$.
+* `TEFF ... GRAVITY ... LTE / ABUNDANCE SCALE ...`: Specifies effective temperature (K), $\log_{10} g (cm \ s^2)$, Local Thermodynamic Equilibrium (LTE), and linear metallicity scale $10^{[\text{M/H}]}$.
 * `READ DECK6 40 ...`: Indicates the ATLAS6 atmosphere deck format and number of depth layers (40 for models 1–609; 64 for improved convective models 610–1200).
 * `PRADK ...`: Radiation pressure at the top boundary layer $dyn \ cm^{-2}$.
 
@@ -384,7 +384,7 @@ integer, parameter    :: in_unit = 10
   `80`- character record length `(Lrecl 80`) of the Kurucz file.
 * `teff, grav, abund`: Store effective temperature ($T_{\text{eff}}$),
   surface gravity ($\log g$), and abundance ($\log[\text{M/H}]$).
-* `f1, f`2: Store the calculated $\log(\text{Flux))$ and Blocking
+* `f1, f`2: Store the calculated $\log(\text{Flux})$ and Blocking
   Fraction (BF).
 * `i, model, num, ios`: Loop counters (`i`, `model`), line count (`num`),
   and file-open status code (`ios`).
