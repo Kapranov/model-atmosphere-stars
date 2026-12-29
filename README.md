@@ -38,7 +38,7 @@ radiation field:
   and G stars,  where high gas density ensures collisional excitation and
   ionization dominate over radiative processes.
 * Where LTE Breaks Down (Non-LTE / NLTE).
-  - Hot O and B stars ($T_{\text{eff}}\simeq 30,000 K$). Intense ultraviolet
+  - Hot O and B stars ($T_{\text{eff}}\gtrsim 30,000 K$). Intense ultraviolet
     radiation drives photoionization and radiative excitation faster than
     collisions can restore equilibrium.
   - Low-density  atmospheres (Supergiants and upper chromospheres). Fewer
