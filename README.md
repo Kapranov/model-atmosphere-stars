@@ -38,14 +38,14 @@ radiation field:
   and G stars,  where high gas density ensures collisional excitation and
   ionization dominate over radiative processes.
 * Where LTE Breaks Down (Non-LTE / NLTE).
-  - Hot O and B stars ($T_{\text{eff}}\ne 30,000 K$). Intense ultraviolet
+  - Hot O and B stars ($T_{\text{eff}}\sim 30,000 K$). Intense ultraviolet
     radiation drives photoionization and radiative excitation faster than
     collisions can restore equilibrium.
   - Low-density  atmospheres (Supergiants and upper chromospheres). Fewer
     collisions per second allow  the  radiation  field to decouple atomic
     level populations from the local kinetic temperature.
   - Cores of strong spectral lines. Lines like $H_{\alpha}$ or
-    $C_{\alpha} H$ & $K$ form high in the atmosphere where photons escape
+    $C_{\alpha} II H$ & $K$ form high in the atmosphere where photons escape
     easily, causing the line core to drop below the local Planck function.
 
 **Main concept**
