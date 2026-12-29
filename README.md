@@ -320,7 +320,7 @@ Table 4 Atmospheric Depth Columns (READ DECK6)
 
 | Column | Header | Physical Quantity | CGS Units | Physical Meaning in the Atmosphere |
 | :--- | :---: | :---: | :---: | :---: |
-| 1 | RHOX | Column mass density | $\int (\rho \, dz) g cm^2$ | Mass of gas in a 1 cm² vertical column above that depth layer; serves as the independent vertical depth coordinate. |
+| 1 | RHOX | Column mass density $\int (\rho \, dz)$ | $g cm^2$ | Mass of gas in a 1 cm² vertical column above that depth layer; serves as the independent vertical depth coordinate. |
 | 2 | T | Kinetic temperature | K | Local gas temperature at that atmospheric layer (starts cool near the outer boundary and rises steeply inward). |
 | 3 | P	| Total gas pressure | dyn $cm^{-2}$ | Thermal gas pressure $P_{\text{gas}}$ supporting the overlying column weight ($P \approx g$ RHOX in hydrostatic equilibrium). |
 | 4 | XNE | Electron number density | $n_{e} \ cm^2$ |	Number of free electrons per cubic centimeter, controlling continuous opacity ($H^{⁻}$ and electron scattering) and Stark broadening. |
